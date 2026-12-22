@@ -18,6 +18,13 @@ npm install
 npm run dev
 ```
 
+## 🎯 Project Goal｜项目目标
+
+This project aims to build a privacy-first, visually immersive, fully browser-native AI client.
+It combines modern 3D interactive UI and the latest MCP tool protocol to provide a clean, safe, and customizable local AI conversation experience for individual developers and AI enthusiasts.
+
+中文：本项目旨在打造隐私优先、沉浸式视觉、纯浏览器本地运行的个人AI客户端。结合现代化3D交互界面与最新MCP工具协议，为个人开发者与AI爱好者提供干净、安全、高度可定制的本地对话体验。
+
 ## Page Routes｜页面入口
 
 • /: Homepage
@@ -33,6 +40,7 @@ npm run dev
 • /legacy/daily.html: Daily news
 
 • /legacy/models.html: Model settings
+
 中文：
 
 • /：开屏与梦幻回廊首页
@@ -58,11 +66,12 @@ npm run dev
 
 • Conversation index, rename, memo & independent workspace
 
-• MCP Streamable HTTP connection, tool list & step-by-step tool call confirmation
+• Support MCP Streamable HTTP protocol: enables LLMs to connect external tools, access extended resources, and complete automated workflows safely
 
 • Daily international news subscription with local cache
 
 • Multiple standalone pages, no need to enter chat first
+
 中文：
 
 • 兼容 OpenAI Chat Completions 接口，可对接各类符合规范的大模型
@@ -73,7 +82,7 @@ npm run dev
 
 • 对话索引、对话重命名、备忘录与独立工作区
 
-• MCP Streamable HTTP 连接，包含工具目录、工具调用逐次确认机制
+• 原生支持MCP流式HTTP协议：让大模型安全连接外部工具、拓展能力边界、完成自动化工作流
 
 • 每日国际新闻订阅，本地缓存日期数据
 
@@ -87,6 +96,7 @@ MCP credentials only exist in page memory; never put them in public URLs.
 本项目为个人实验项目。API Key、Bearer Token、聊天记录、IndexedDB存储的图片与语音全部保存在浏览器本地，请勿将密钥提交至GitHub。
 MCP凭据仅在页面内存临时使用，禁止写入公开URL。
 Large binary assets such as icons and videos should be bundled in release packages. Use Git LFS or Release Assets for uploading.
+
 中文：public/legacy/jacaranda.png、图标、开屏视频等大型二进制素材随项目发布包分发；若通过GitHub网页/API上传这类资源，请使用 Git LFS 或 Release Asset。
 
 ## 📜 License｜许可
@@ -95,5 +105,6 @@ Copyright © 2026 All rights reserved.
 
 This project is for demonstration only. All rights reserved.
 No copying, modification, redistribution or commercial use is permitted without prior written permission from the author.
+
 中文：
 本项目仅作为个人作品展示，保留全部著作权。未经作者书面许可，禁止复制、修改、分发、二次分发及任何商业使用，仅允许在线浏览。
