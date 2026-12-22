@@ -1,0 +1,7 @@
+import {defineConfig} from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+import path from 'path'
+export default defineConfig({plugins:[react(),tailwindcss(),digestPlugin()],resolve:{alias:{'@':path.resolve(__dirname,'src')}}})
+
+function digestPlugin(){let memory=[];function setup(server){server.middlewares.use('/api/rv-digest',async(req,res)=>{const send=(code,txt)=>{res.statusCode=code;res.setHeader('Content-Type','application/xml; charset=utf-8');res.setHeader('X-Content-Type-Options','nosniff');res.end(txt)};const i=new URL(req.url,'http://localhost').searchParams.get('feed');if(req.method!=='GET'||!['0','1'].includes(i))return send(400,'');const prev=memory[i];if(prev&&Date.now()-prev.t<900000)return send(200,prev.txt);try{const src=['https://news.un.org/feed/subscribe/zh/news/all/rss.xml','https://www.chinanews.com.cn/rss/world.xml'][i];const r=await fetch(src,{signal:AbortSignal.timeout(9000)});if(!r.ok)throw Error();const txt=await r.text();if(txt.length>2500000||!txt.includes('<item'))throw Error();memory[i]={txt,t:Date.now()};send(200,txt)}catch{send(502,'')}})}return {name:'reverie-digest',configureServer:setup,configurePreviewServer:setup}}
