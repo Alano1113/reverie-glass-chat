@@ -1,0 +1,4 @@
+@import "tailwindcss";
+html,body,#root{height:100%;margin:0}
+body{font-family:-apple-system,'PingFang SC','Helvetica Neue',system-ui,sans-serif;color:#1c1b22;overflow:hidden}
+.aurora{background:radial-gradient(60% 40% at 15% 12%,#ffd6e5,transparent 70%),radial-gradient(55% 40% at 92% 30%,#c9e0ff,transparent 70%),radial-gradient(60% 45% at 25% 92%,#e0d2ff,transparent 70%),radial-gradient(50% 35% at 96% 96%,#ffe8cc,transparent 70%),#f1eef7}
