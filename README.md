@@ -16,6 +16,8 @@
 ```bash
 npm install
 npm run dev
+```
+
 Page Routes｜页面入口
 
 • /: Homepage
