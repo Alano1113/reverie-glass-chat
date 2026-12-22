@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+.vscode/
+.idea/
+# Never commit local chat exports or credentials
+memory-*.json
+记忆-*.json
+*.key
+*.pem
