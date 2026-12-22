@@ -18,7 +18,7 @@ npm install
 npm run dev
 ```
 
-Page Routes｜页面入口
+## Page Routes｜页面入口
 
 • /: Homepage
 
@@ -48,7 +48,7 @@ Page Routes｜页面入口
 • /legacy/daily.html：世界日刊
 
 • /legacy/models.html：模型与参数
-✨ Features｜功能特性
+## ✨ Features｜功能特性
 
 • Compatible with OpenAI Chat Completions API
 
@@ -78,7 +78,8 @@ Page Routes｜页面入口
 • 每日国际新闻订阅，本地缓存日期数据
 
 • 多独立页面设计，无需先进聊天页即可访问各模块
-⚠️ Notes｜注意事项
+
+## ⚠️ Notes｜注意事项
 
 This is a personal experimental project. API keys, tokens, chat history, images and audio are stored locally in browser. Do NOT commit secrets to GitHub.
 MCP credentials only exist in page memory; never put them in public URLs.
@@ -87,7 +88,8 @@ MCP credentials only exist in page memory; never put them in public URLs.
 MCP凭据仅在页面内存临时使用，禁止写入公开URL。
 Large binary assets such as icons and videos should be bundled in release packages. Use Git LFS or Release Assets for uploading.
 中文：public/legacy/jacaranda.png、图标、开屏视频等大型二进制素材随项目发布包分发；若通过GitHub网页/API上传这类资源，请使用 Git LFS 或 Release Asset。
-📜 License｜许可
+
+## 📜 License｜许可
 
 Copyright © 2026 All rights reserved.
 
