@@ -1,5 +1,9 @@
 # Reverie Glass Chat
-
+<div>
+<img src="jacaranda.png.PNG" width="300" />
+<img src="bar.png.PNG" width="300" />
+<img src="study.png.PNG" width="300" />
+</div>
 一个梦幻回廊风格的个人 AI 对话前端：三套 Three.js 场景、液态玻璃界面、语音/附件、工作区、MCP、世界日刊、模型配置与独立功能页面。
 
 ## 本地运行
